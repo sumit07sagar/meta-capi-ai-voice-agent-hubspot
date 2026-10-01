@@ -2,7 +2,7 @@
 
 **Client:** Lumida Wealth · **Built by:** [Sumit Sagar](https://github.com/sumit07sagar) · [Growth100X](https://growth100x.com)
 
-A full lead-to-call system for a US wealth management firm: clean Meta ad tracking through the **Conversions API (CAPI)**, a fresh paid campaign on top of it, and an **AI voice agent wired into HubSpot** so every new lead gets a call automatically.
+A full lead-to-call system for a wealth management firm: clean Meta ad tracking through the **Conversions API (CAPI)**, a fresh paid campaign on top of it, and an **AI voice agent wired into HubSpot** so every new lead gets a call automatically.
 
 > **Showcase repository.** This README documents what was built and why. Client code, IDs and credentials are not published.
 
