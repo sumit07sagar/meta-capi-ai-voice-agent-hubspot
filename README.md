@@ -30,6 +30,13 @@ The goal: one consistent, privacy-safe event layer, ad platforms that learn from
 - An AI voice agent that **calls new leads automatically** the moment they land in HubSpot
 - Qualifies the lead and books the next step. No manual dialling, no lead left waiting
 
+### 4. November 2026: full-funnel paid acquisition
+- Vertical Meta campaigns (physicians; equity-compensated tech employees) on purpose-built funnel pages with SMS opt-in and booking
+- Video retargeting sequences, with creatives chosen on hook rate and CTR
+- Campaigns rebuilt under Meta's Special Ad Category for financial products; TCPA consent beside every phone field
+- Brand-search defence plan, show-rate email/SMS sequence, new Meta + Google tags on the main site
+- An always-on client-ops agent that turns Slack requests into specs, data pulls and draft replies for approval
+
 ## Architecture
 
 ```
